@@ -1,0 +1,34 @@
+{
+  "OTIS_Skin": {
+    "sha256": "166cc75596e4bcdcbb0132922b357d89ea09e55c2f14ca8b194a482e436b4cb5",
+    "vertices": 486608,
+    "polygons": 578079,
+    "materials": [
+      "OTIS peach skin"
+    ]
+  },
+  "OTIS_Eye_L": {
+    "sha256": "2665feac98b4e2493fe6d65455ff86e36c276807d0b9d5c5558bff4d41615978",
+    "vertices": 2498,
+    "polygons": 2560,
+    "materials": [
+      "OTIS glossy dark eyes"
+    ]
+  },
+  "OTIS_Eye_R": {
+    "sha256": "1b6245ec6345ae0fda1d8c71fdc51c16c24ce86b7e3c9a5564e1426ed925aad0",
+    "vertices": 2498,
+    "polygons": 2560,
+    "materials": [
+      "OTIS glossy dark eyes"
+    ]
+  },
+  "OTIS_Downturned_Mouth": {
+    "sha256": "f3f4eca4b50226d283fc47a6060639211a6ee9bb6db0b4b83c8abf106e9aa088",
+    "vertices": 1668,
+    "polygons": 1658,
+    "materials": [
+      "OTIS natural mouth crease.001"
+    ]
+  }
+}

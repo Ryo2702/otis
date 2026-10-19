@@ -1,0 +1,21 @@
+00:00.079  color_management | Using OCIO=/usr/share/blender/5.2/datafiles/colormanagement/config.ocio
+00:01.157  blend            | Read blend: "/home/ryo/meme-proj/otis/output/OTIS_actions.blend"
+BlenderMCP addon registered
+22:56:51 | INFO: Data are loaded, start creating Blender stuff
+22:56:51 | INFO: Blender create Mesh node OTIS_Eye_L
+22:56:51 | INFO: Blender create Mesh node OTIS_Eye_R
+22:56:51 | INFO: Blender create Mesh node OTIS_Downturned_Mouth
+22:56:51 | INFO: Blender create Mesh node OTIS_Eyelids_L
+22:56:51 | INFO: Blender create Mesh node OTIS_Eyelids_R
+22:56:51 | INFO: Blender create Mesh node OTIS_Mouth_Interior
+22:56:51 | INFO: Blender create Mesh node Torso volume.001
+22:56:59 | INFO: Blender create Mesh node OTIS_Tongue
+22:56:59 | INFO: glTF import finished in 7.67s
+Traceback (most recent call last):
+  File "/home/ryo/meme-proj/otis/scripts/run_blender_stage.py", line 10, in <module>
+    exec(compile(stage.read_text(), str(stage), 'exec'), {'__name__': '__main__'})
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ryo/meme-proj/otis/scripts/reimport_actions.py", line 61, in <module>
+    mesh=evaluated.to_mesh()
+RuntimeError: Error: Object does not have geometry data
+

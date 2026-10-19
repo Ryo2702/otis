@@ -1,0 +1,68 @@
+00:00.538  color_management | Using OCIO=/usr/share/blender/5.2/datafiles/colormanagement/config.ocio
+00:03.001  blend            | Read blend: "/home/ryo/meme-proj/otis/output/OTIS_actions.blend"
+BlenderMCP addon registered
+Neutral coordinate hashes and evaluated rest pose match all four original meshes
+INFO Draco is available, use library at /usr/lib/blender/5.2/scripts/addons_core/io_scene_gltf2/libbf_intern_draco_bridge.so
+ERROR MeshOptimizer is not available because library could not be found at /usr/lib/blender/5.2/scripts/addons_core/io_scene_gltf2/libbf_intern_meshopt_bridge.so
+22:53:55 | INFO: Starting glTF 2.0 export
+22:53:55 | INFO: Extracting primitive: OTIS_Downturned_Mouth
+22:53:55 | INFO: Primitives created: 1
+22:53:55 | INFO: Extracting primitive: OTIS_Eye_L
+22:53:55 | INFO: Primitives created: 1
+22:53:55 | INFO: Extracting primitive: OTIS_Eye_R
+22:53:55 | INFO: Primitives created: 1
+22:53:55 | INFO: Extracting primitive: OTIS_Eyelids_L
+22:53:55 | INFO: Primitives created: 1
+22:53:55 | INFO: Extracting primitive: OTIS_Eyelids_R
+22:53:55 | INFO: Primitives created: 1
+22:53:55 | INFO: Extracting primitive: OTIS_Mouth_Interior
+22:53:55 | INFO: Primitives created: 1
+22:53:55 | INFO: Extracting primitive: Torso volume.001
+22:54:05 | INFO: Primitives created: 1
+22:54:05 | INFO: Extracting primitive: OTIS_Tongue
+22:54:05 | INFO: Primitives created: 1
+22:54:07 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:07 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:07 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:11 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:11 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:11 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:11 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:16 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:16 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:16 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:16 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:16 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:16 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:20 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:20 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:20 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:20 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:20 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:20 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:20 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:20 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:20 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:20 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:24 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:24 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:24 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:24 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:24 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:24 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:26 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:26 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:28 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:28 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:28 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:28 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:30 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:30 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:30 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:30 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:30 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:31 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:31 | WARNING: Baking animation because the number of keyframes is not equal for all channel tracks
+22:54:33 | INFO: Finished glTF 2.0 export in 37.93054938316345 s
+
+OTIS animated GLB exported: /home/ryo/meme-proj/otis/output/OTIS_actions.glb

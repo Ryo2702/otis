@@ -1,0 +1,251 @@
+{
+  "file": "/home/ryo/meme-proj/otis/output/OTIS_actions.glb",
+  "bytes": 69867448,
+  "animations": [
+    {
+      "name": "OTIS_BLINK",
+      "seconds": 0.4000000059604645,
+      "channels": 27,
+      "varying_channels": [
+        {
+          "node": "OTIS_Eyelids_L",
+          "path": "weights"
+        },
+        {
+          "node": "OTIS_Eyelids_R",
+          "path": "weights"
+        }
+      ],
+      "neutral_endpoints": true
+    },
+    {
+      "name": "OTIS_BODY_JIGGLE",
+      "seconds": 1.2999999523162842,
+      "channels": 27,
+      "varying_channels": [
+        {
+          "node": "BODY",
+          "path": "translation"
+        },
+        {
+          "node": "BODY",
+          "path": "rotation"
+        },
+        {
+          "node": "HEAD",
+          "path": "rotation"
+        }
+      ],
+      "neutral_endpoints": true
+    },
+    {
+      "name": "OTIS_IDLE",
+      "seconds": 6.0,
+      "channels": 27,
+      "varying_channels": [
+        {
+          "node": "BODY",
+          "path": "scale"
+        },
+        {
+          "node": "HEAD",
+          "path": "rotation"
+        },
+        {
+          "node": "OTIS_Eyelids_L",
+          "path": "weights"
+        },
+        {
+          "node": "OTIS_Eyelids_R",
+          "path": "weights"
+        }
+      ],
+      "neutral_endpoints": true
+    },
+    {
+      "name": "OTIS_LOOK_LEFT",
+      "seconds": 1.7999999523162842,
+      "channels": 27,
+      "varying_channels": [
+        {
+          "node": "HEAD",
+          "path": "rotation"
+        },
+        {
+          "node": "EYE_L",
+          "path": "translation"
+        },
+        {
+          "node": "EYE_L",
+          "path": "rotation"
+        },
+        {
+          "node": "EYE_R",
+          "path": "translation"
+        },
+        {
+          "node": "EYE_R",
+          "path": "rotation"
+        }
+      ],
+      "neutral_endpoints": true
+    },
+    {
+      "name": "OTIS_LOOK_RIGHT",
+      "seconds": 1.7999999523162842,
+      "channels": 27,
+      "varying_channels": [
+        {
+          "node": "HEAD",
+          "path": "rotation"
+        },
+        {
+          "node": "EYE_L",
+          "path": "translation"
+        },
+        {
+          "node": "EYE_L",
+          "path": "rotation"
+        },
+        {
+          "node": "EYE_R",
+          "path": "translation"
+        },
+        {
+          "node": "EYE_R",
+          "path": "rotation"
+        }
+      ],
+      "neutral_endpoints": true
+    },
+    {
+      "name": "OTIS_RAGE",
+      "seconds": 2.0,
+      "channels": 27,
+      "varying_channels": [
+        {
+          "node": "HEAD",
+          "path": "rotation"
+        },
+        {
+          "node": "OTIS_Downturned_Mouth",
+          "path": "weights"
+        },
+        {
+          "node": "OTIS_Eyelids_L",
+          "path": "weights"
+        },
+        {
+          "node": "OTIS_Eyelids_R",
+          "path": "weights"
+        },
+        {
+          "node": "OTIS_Skin",
+          "path": "weights"
+        }
+      ],
+      "neutral_endpoints": true
+    },
+    {
+      "name": "OTIS_SAD",
+      "seconds": 2.4000000953674316,
+      "channels": 27,
+      "varying_channels": [
+        {
+          "node": "HEAD",
+          "path": "rotation"
+        },
+        {
+          "node": "OTIS_Downturned_Mouth",
+          "path": "weights"
+        },
+        {
+          "node": "OTIS_Skin",
+          "path": "weights"
+        }
+      ],
+      "neutral_endpoints": true
+    },
+    {
+      "name": "OTIS_SMALL_BOUNCE",
+      "seconds": 1.2999999523162842,
+      "channels": 27,
+      "varying_channels": [
+        {
+          "node": "ROOT",
+          "path": "translation"
+        },
+        {
+          "node": "BODY",
+          "path": "scale"
+        },
+        {
+          "node": "HEAD",
+          "path": "rotation"
+        }
+      ],
+      "neutral_endpoints": true
+    },
+    {
+      "name": "OTIS_TAIL_WIGGLE",
+      "seconds": 1.600000023841858,
+      "channels": 27,
+      "varying_channels": [
+        {
+          "node": "TAIL",
+          "path": "rotation"
+        },
+        {
+          "node": "TAIL_TIP",
+          "path": "rotation"
+        }
+      ],
+      "neutral_endpoints": true
+    },
+    {
+      "name": "OTIS_TONGUE_OUT",
+      "seconds": 2.0,
+      "channels": 27,
+      "varying_channels": [
+        {
+          "node": "OTIS_Downturned_Mouth",
+          "path": "weights"
+        },
+        {
+          "node": "OTIS_Eyelids_L",
+          "path": "weights"
+        },
+        {
+          "node": "OTIS_Eyelids_R",
+          "path": "weights"
+        },
+        {
+          "node": "OTIS_Mouth_Interior",
+          "path": "weights"
+        },
+        {
+          "node": "OTIS_Skin",
+          "path": "weights"
+        },
+        {
+          "node": "OTIS_Tongue",
+          "path": "weights"
+        }
+      ],
+      "neutral_endpoints": true
+    }
+  ],
+  "vertex_counts": {
+    "OTIS_Downturned_Mouth": 1668,
+    "OTIS_Eye_L": 2498,
+    "OTIS_Eye_R": 2498,
+    "OTIS_Eyelids_L": 2306,
+    "OTIS_Eyelids_R": 2306,
+    "OTIS_Mouth_Interior": 1106,
+    "OTIS_Skin": 535186,
+    "OTIS_Tongue": 1986
+  },
+  "skin_count": 1,
+  "embedded_images": 1,
+  "no_studio_or_reference_objects": true
+}
