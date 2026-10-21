@@ -1,5 +1,12 @@
 # OTIS — reference-faithful 3D reconstruction
 
+## Interactive website
+
+The React / JavaScript website is in [`website/`](website/README.md). Run `cd website && npm run dev` to preview it. The production build is in `website/dist/`.
+
+It uses the saved `output/OTIS_actions.glb` through a losslessly compressed web copy, with all ten animations, mouth/body hotspots, action buttons, and automatic idle return. Set the real contract and Buy / Chart / X destinations in `website/src/config.js` before launch. Build and Three.js playback checks passed; browser review and Sites publication are blocked by this environment’s socket / DNS restrictions.
+
+
 This project contains the five original reference images, MCP setup, and an editable reconstruction in progress. It does not contain a completed, likeness-approved model.
 
 **19 October 2026, latest revision:** The face has recessed eyes, heavier brows, a closed drooping mouth, irregular forehead folds and variable polygon sizes. [Milestone 12](output/milestones/OTIS_12_lower_brows.blend) lowers the eyebrows and under-eye wrinkles from milestone 11 and passes mesh checks. [Updated front preview](output/renders/lower-brows-front.png). Likeness remains approximate; see [current progress](output/PROGRESS.md).

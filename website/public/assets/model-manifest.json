@@ -1,0 +1,24 @@
+{
+  "source": "../output/OTIS_actions.glb",
+  "sourceSha256": "56b2b9c943cbb08f15f14b2a78b98af88ca8bad4abf03d670d2bc2284604a1ce",
+  "originalBytes": 69867448,
+  "webBytes": 38376504,
+  "meshesVerified": 8,
+  "exactDataPreserved": true,
+  "clips": [
+    "OTIS_BLINK",
+    "OTIS_BODY_JIGGLE",
+    "OTIS_IDLE",
+    "OTIS_LOOK_LEFT",
+    "OTIS_LOOK_RIGHT",
+    "OTIS_RAGE",
+    "OTIS_SAD",
+    "OTIS_SMALL_BOUNCE",
+    "OTIS_TAIL_WIGGLE",
+    "OTIS_TONGUE_OUT"
+  ],
+  "files": [
+    "OTIS_actions.glb",
+    "OTIS_actions-1.bin"
+  ]
+}
