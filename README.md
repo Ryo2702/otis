@@ -9,7 +9,7 @@ The real model loads from `website/public/models/OTIS_actions.glb`; keep its com
 
 This project contains the five original reference images, MCP setup, and an editable reconstruction in progress. It does not contain a completed, likeness-approved model.
 
-**19 October 2026, latest revision:** The face has recessed eyes, heavier brows, a closed drooping mouth, irregular forehead folds and variable polygon sizes. [Milestone 12](output/milestones/OTIS_12_lower_brows.blend) lowers the eyebrows and under-eye wrinkles from milestone 11 and passes mesh checks. [Updated front preview](output/renders/lower-brows-front.png). Likeness remains approximate; see [current progress](output/PROGRESS.md).
+**21 October 2026, latest revision:** The recessed back patch is restored in [the animated model](output/OTIS_actions.blend), preserving the topology, facial expressions and all ten clips. [Repaired back preview](output/renders/repaired-back-back.png). The earlier [milestone 12](output/milestones/OTIS_12_lower_brows.blend) retains the pre-repair geometry. Likeness remains approximate; see [current progress](output/PROGRESS.md).
 
 Start with [the Arch Linux setup guide](OTIS-ARCH-LINUX-MCP-SETUP.md). Use your existing MCP-capable agent; a second AI extension is unnecessary.
 

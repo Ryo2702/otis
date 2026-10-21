@@ -1,6 +1,27 @@
-# OTIS reconstruction — 19 October 2026
+# OTIS reconstruction — 21 October 2026
 
 Status: **work in progress; likeness gates have not passed**.
+
+## Back repair — 21 October 2026
+
+`OTIS_actions.blend` restores the recessed upper-right back from the intact left
+surface, blends the join, and retains all 486,608 skin vertices and 578,079 faces.
+The defect was a displaced patch, not an open mesh boundary. The same correction
+was applied to every facial shape key, retaining the existing expression deltas,
+weights, UVs and ten animation clips. The neutral baseline now records this repair.
+
+`scripts/repair_back.py` reproduces the repair on the previous animated source and
+checks the local surface, finite coordinates and watertight topology. Historical
+milestones remain unchanged. Previews: `renders/repaired-back-back.png`,
+`renders/repaired-back-side.png`, and `renders/repaired-back-top.png`.
+
+The saved model passed `verify_scene.py`, `verify_actions.py` and
+`verify_actions_glb.py`, including all ten neutral endpoints and blink occlusion.
+The animated GLB and website GLB/buffer were regenerated; `npm run assets`
+verified exact preservation of all eight meshes, morphs, rig data and ten clips.
+All 13 website tests and the production build passed; browser UI checks were not rerun.
+Blender's live connection did not respond;
+reopen `OTIS_actions.blend` to see the saved change in an existing Blender window.
 
 ## Latest face revision — milestone 12
 

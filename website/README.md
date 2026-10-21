@@ -25,7 +25,7 @@ Deploy the complete `dist/` folder. Dependencies are locked; the requested runti
 
 The website loads **`public/models/OTIS_actions.glb`**. Keep **`OTIS_actions-1.bin` in the same directory**. This is the original Blender export with lossless mesh compression and its buffer split for static-hosting size limits. No geometry is simplified, and no mesh, morph, rig, UV, texture or animation values are quantized. The preparation script checks those values against the saved source. Meshopt may cyclically rotate triangle indices without changing topology or winding.
 
-Original files are untouched:
+Source model files (updated with the back repair on 21 October 2026):
 
 - `../output/OTIS_actions.glb`
 - `../output/OTIS_actions.blend`

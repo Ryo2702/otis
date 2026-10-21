@@ -1,6 +1,6 @@
 {
   "file": "/home/ryo/meme-proj/otis/output/OTIS_actions.glb",
-  "bytes": 69867448,
+  "bytes": 69864712,
   "animations": [
     {
       "name": "OTIS_BLINK",
@@ -242,7 +242,7 @@
     "OTIS_Eyelids_L": 2306,
     "OTIS_Eyelids_R": 2306,
     "OTIS_Mouth_Interior": 1106,
-    "OTIS_Skin": 535186,
+    "OTIS_Skin": 535191,
     "OTIS_Tongue": 1986
   },
   "skin_count": 1,
