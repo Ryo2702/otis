@@ -1,6 +1,19 @@
-# OTIS reconstruction — 21 October 2026
+# GLOM reconstruction — 21 October 2026
 
 Status: **work in progress; likeness gates have not passed**.
+
+## Dark skin and lighting — 21 October 2026
+
+The animated Blender source and GLB now use deeper warm brown skin with a subtle
+coat highlight. Both eyelids share the same material. The Blender studio has
+less fill light and a warm rim light; the website uses matching warm lighting,
+reduced ambient light, self-shadowing and a shadow-receiving ground plane.
+`scripts/darken_skin.py` reproduces the material and studio changes. Neutral
+coordinate hashes remain unchanged, and all ten exported clips pass validation.
+The website model and loading poster were regenerated. All 13 website tests and
+the production build pass. Desktop and mobile Chromium previews loaded without
+page errors and were visually checked; see `renders/dark-skin-website-desktop.png`,
+`renders/dark-skin-website-mobile.png` and `renders/dark-skin-front.png`.
 
 ## Back repair — 21 October 2026
 

@@ -40,8 +40,7 @@ export default function App() {
   return <MotionConfig reducedMotion="user"><a className="skip-link" href="#actions">Skip to character controls</a><div className={`experience ${hover ? 'over-hotspot' : ''}`}>
     <Navigation sound={sound} goTo={goTo}/>
     <main className={`scene-main scene-${scene}`} id="main">
-      <div className="scene-ground" aria-hidden="true"/>
-      <Suspense fallback={<div className="scene-loading" role="status">Loading the real OTIS…</div>}><OtisCanvas
+      <Suspense fallback={<div className="scene-loading" role="status">Loading the real GLOM…</div>}><OtisCanvas
         ready={ready} error={error} onError={onError} cameraCommand={interactions.cameraCommand}
         reduced={Boolean(reduced)} noteActivity={interactions.noteActivity} automaticMotion={automaticMotion}
         onPlayer={interactions.onPlayer} onAction={interactions.onAction} trigger={interactions.trigger} setHover={setHover}

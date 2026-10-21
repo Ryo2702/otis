@@ -1,5 +1,5 @@
 // Supply verified launch details here. Nothing is connected to a wallet or API.
-export const TOKEN = { ticker: '$OTIS', network: '', contract: '', buyUrl: '', chartUrl: '', xUrl: '' };
+export const TOKEN = { ticker: '$GLOM', network: '', contract: '', buyUrl: '', chartUrl: '', xUrl: '' };
 
 export function safeLink(value) {
   try { const url = new URL(value); return url.protocol === 'https:' && !url.username && !url.password ? url.href : ''; }

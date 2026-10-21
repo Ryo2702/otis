@@ -1,8 +1,8 @@
 {
   "source": "../output/OTIS_actions.glb",
-  "sourceSha256": "fd4cc377f909b4e1d20b897f5f1ca95965f4b80ff7a6d8b3320b0ecedfef9048",
-  "originalBytes": 69864712,
-  "webBytes": 38455380,
+  "sourceSha256": "3e90ba905c241752847f982072b284068b0eae90990197584a56ba835e873740",
+  "originalBytes": 69864944,
+  "webBytes": 38455612,
   "meshesVerified": 8,
   "exactDataPreserved": true,
   "clips": [

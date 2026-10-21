@@ -24,7 +24,7 @@ export function createInteractionRegions(scene) {
   const anchors = REGIONS.map(region => {
     const source = region.part === 'body' ? body : meshes.find(mesh => mesh.name.includes(region.part));
     const bone = scene.getObjectByName(region.bone);
-    if (!source || !bone) throw new Error(`Missing mesh or bone for OTIS ${region.id} interaction.`);
+    if (!source || !bone) throw new Error(`Missing mesh or bone for GLOM ${region.id} interaction.`);
     const desired = new Vector3(...region.center);
     const local = source.worldToLocal(desired.clone());
     const positions = source.geometry.attributes.position;

@@ -39,7 +39,7 @@ try {
   expect(Buffer.compare(beforeDrag, await page.locator('canvas').screenshot())).not.toBe(0);
   await reset();
   const nav = page.locator('.scene-footer');
-  await nav.getByRole('button', { name: 'Annoy OTIS', exact: true }).click();
+  await nav.getByRole('button', { name: 'Annoy GLOM', exact: true }).click();
   await expect(page.locator('.annoy-panel')).toBeVisible();
   for (const action of ACTIONS) {
     await page.locator(`[data-action="${action.name}"]`).click();
@@ -48,17 +48,17 @@ try {
   }
   await expect(page.locator('.reaction-total strong')).toHaveText('14');
   await nav.getByRole('button', { name: 'His story', exact: true }).click();
-  await expect(page.getByRole('heading', { name: 'OTIS was not chosen.' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'GLOM was not chosen.' })).toBeVisible();
   await page.getByRole('button', { name: 'Go on, then' }).click();
   await expect(page.getByRole('heading', { name: 'He just sat there.' })).toBeVisible();
-  await nav.getByRole('button', { name: '$OTIS', exact: true }).click();
-  await expect(page.getByRole('button', { name: 'Buy $OTIS — not announced' })).toBeDisabled();
+  await nav.getByRole('button', { name: '$GLOM', exact: true }).click();
+  await expect(page.getByRole('button', { name: 'Buy $GLOM — not announced' })).toBeDisabled();
   await expect(page.getByRole('button', { name: 'Copy contract address' })).toHaveCount(0);
   await page.getByRole('button', { name: 'Enable sound' }).click();
   await expect(page.getByRole('button', { name: 'Mute sound' })).toHaveAttribute('aria-pressed', 'true');
   await page.getByRole('button', { name: 'Mute sound' }).click();
   await page.setViewportSize({ width: 390, height: 844 });
-  for (const label of ['Meet OTIS', 'His story', 'Annoy OTIS', '$OTIS']) {
+  for (const label of ['Meet GLOM', 'His story', 'Annoy GLOM', '$GLOM']) {
     await nav.getByRole('button', { name: label, exact: true }).click();
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     await page.screenshot({ path: `test-results/mobile-${label.replace(/\W+/g, '-')}.png`, fullPage: true });
@@ -69,7 +69,7 @@ try {
   const missing = await browser.newPage();
   await missing.route('**/models/OTIS_actions.glb', route => route.fulfill({ status: 404, body: 'Missing model' }));
   await missing.goto(process.env.BASE_URL || 'http://127.0.0.1:5173');
-  await expect(missing.getByRole('alert')).toContainText('OTIS could not load', { timeout: 30000 });
+  await expect(missing.getByRole('alert')).toContainText('GLOM could not load', { timeout: 30000 });
   await expect(missing.locator('.action-controls button').first()).toBeDisabled();
   console.log('Passed browser checks: GLB, hits, animation, orbit/reset, counters, story, sound, launch links, mobile layouts, reduced motion, missing asset.');
 } finally { await browser.close(); }

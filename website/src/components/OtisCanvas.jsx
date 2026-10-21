@@ -20,7 +20,7 @@ function CameraRig({ command, reduced, noteActivity, onError }) {
   const tween = useRef();
   useEffect(() => {
     const sync = () => set({ frameloop: document.hidden ? 'never' : 'always' });
-    const lost = event => { event.preventDefault(); onError('WebGL context was lost. Reload to reconnect OTIS.'); };
+    const lost = event => { event.preventDefault(); onError('WebGL context was lost. Reload to reconnect GLOM.'); };
     document.addEventListener('visibilitychange', sync);
     gl.domElement.addEventListener('webglcontextlost', lost);
     sync();
@@ -50,16 +50,19 @@ function CameraRig({ command, reduced, noteActivity, onError }) {
   return <OrbitControls ref={controls} makeDefault target={CAMERA_TARGET} enableDamping dampingFactor={.09} rotateSpeed={.65} enablePan={false} enableZoom={false} {...ORBIT_LIMITS} onStart={noteActivity}/>;
 }
 export default function OtisCanvas({ ready, error, onError, cameraCommand, reduced, noteActivity, ...modelProps }) {
-  return <div className="character-stage" data-ready={ready} aria-label="Interactive OTIS. Drag to rotate; tap his face, belly, feet or tail.">
-    {!ready && !error && <div className="loading-character"><img src="/images/otis-poster.png" alt="Saved render of OTIS while the original 3D model loads"/><span role="status">Getting absolutely nowhere… <small>Loading OTIS</small></span></div>}
-    {!error && <ModelBoundary onError={onError}><Canvas camera={{ position: [0, 2.5, 12.4], fov: 32, near: .1, far: 80 }} dpr={[1, typeof navigator !== 'undefined' && (navigator.hardwareConcurrency <= 4 || navigator.maxTouchPoints > 0) ? 1 : 1.5]} gl={{ antialias: true, alpha: true, powerPreference: 'high-performance' }} fallback={<p>WebGL is unavailable. OTIS requires a browser with 3D support.</p>}>
-      <ambientLight intensity={1.15}/><hemisphereLight args={['#fff6e7', '#987c65', 1.65]}/>
-      <directionalLight position={[-4, 7, 7]} intensity={3.2} color="#fff4e8"/>
-      <directionalLight position={[5, 3, 2]} intensity={1.2} color="#e2e7ed"/>
-      <directionalLight position={[0, 5, -4]} intensity={1.8} color="#ffdcbb"/>
+  return <div className="character-stage" data-ready={ready} aria-label="Interactive GLOM. Drag to rotate; tap his face, belly, feet or tail.">
+    {!ready && !error && <div className="loading-character"><img src="/images/otis-poster.png" alt="Saved render of GLOM while the original 3D model loads"/><span role="status">Getting absolutely nowhere… <small>Loading GLOM</small></span></div>}
+    {!error && <ModelBoundary onError={onError}><Canvas shadows="percentage" camera={{ position: [0, 2.5, 12.4], fov: 32, near: .1, far: 80 }} dpr={[1, typeof navigator !== 'undefined' && (navigator.hardwareConcurrency <= 4 || navigator.maxTouchPoints > 0) ? 1 : 1.5]} gl={{ antialias: true, alpha: true, powerPreference: 'high-performance' }} fallback={<p>WebGL is unavailable. GLOM requires a browser with 3D support.</p>}>
+      <ambientLight intensity={.35}/><hemisphereLight args={['#fff0dc', '#675244', .7]}/>
+      <directionalLight position={[-4, 7, 7]} intensity={3.5} color="#fff0dd" castShadow shadow-mapSize={[1024, 1024]} shadow-camera-left={-4.5} shadow-camera-right={4.5} shadow-camera-top={5} shadow-camera-bottom={-4} shadow-camera-near={1} shadow-camera-far={20} shadow-bias={-.0001} shadow-normalBias={.035} shadow-radius={3}/>
+      <directionalLight position={[5, 3, 2]} intensity={.5} color="#e2e7ed"/>
+      <directionalLight position={[1, 5, -4]} intensity={2.8} color="#ffc789"/>
+      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -.045, 0]} receiveShadow>
+        <planeGeometry args={[16, 16]}/><shadowMaterial transparent opacity={.24} depthWrite={false}/>
+      </mesh>
       <CameraRig command={cameraCommand} reduced={reduced} noteActivity={noteActivity} onError={onError}/>
       <Suspense fallback={null}><OtisModel {...modelProps}/></Suspense>
     </Canvas></ModelBoundary>}
-    {error && <div className="development-warning" role="alert"><strong>OTIS could not load.</strong><p>{error}</p><code>/models/OTIS_actions.glb</code><p>Check that the GLB and its companion buffer are deployed together, with all ten exported clips.</p><button onClick={() => window.location.reload()}>Retry OTIS</button></div>}
+    {error && <div className="development-warning" role="alert"><strong>GLOM could not load.</strong><p>{error}</p><code>/models/OTIS_actions.glb</code><p>Check that the GLB and its companion buffer are deployed together, with all ten exported clips.</p><button onClick={() => window.location.reload()}>Retry GLOM</button></div>}
   </div>;
 }

@@ -18,7 +18,7 @@ export default function useOtisSound() {
       audio.current ||= new Audio();
       await audio.current.resume();
       enabledRef.current = true; setEnabled(true); setError('');
-    } catch { setError('Sound is unavailable. OTIS will remain silently irritated.'); }
+    } catch { setError('Sound is unavailable. GLOM will remain silently irritated.'); }
   }, []);
   const play = useCallback(name => {
     const context = audio.current;

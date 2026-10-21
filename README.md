@@ -1,15 +1,15 @@
-# OTIS — reference-faithful 3D reconstruction
+# GLOM — reference-faithful 3D reconstruction
 
 ## Interactive website
 
-The React / Vite experience is in [`website/`](website/README.md). Run `cd website && npm run dev`. Four scenes share one OTIS model, with six animated raycast regions, camera orbit, all ten clips, story reactions, optional sound and session-only counters.
+The React / Vite experience is in [`website/`](website/README.md). Run `cd website && npm run dev`. Four scenes share one GLOM model, with six animated raycast regions, camera orbit, all ten clips, story reactions, optional sound and session-only counters.
 
 The real model loads from `website/public/models/OTIS_actions.glb`; keep its companion `.bin` file beside it. Set verified launch details in `website/src/data/tokenConfig.js`. Model/playback/raycast tests and production compilation pass. Browser QA and publication remain blocked by this environment’s socket / DNS restrictions. The main disk is almost full, so the final build and installed dependencies use temporary storage; see the website README.
 
 
 This project contains the five original reference images, MCP setup, and an editable reconstruction in progress. It does not contain a completed, likeness-approved model.
 
-**21 October 2026, latest revision:** The recessed back patch is restored in [the animated model](output/OTIS_actions.blend), preserving the topology, facial expressions and all ten clips. [Repaired back preview](output/renders/repaired-back-back.png). The earlier [milestone 12](output/milestones/OTIS_12_lower_brows.blend) retains the pre-repair geometry. Likeness remains approximate; see [current progress](output/PROGRESS.md).
+**21 October 2026, latest revision:** [The animated model](output/OTIS_actions.blend) has a repaired back and darker warm brown skin. The website adds deeper shadows and a subtle amber rim glow. Topology, expressions and all ten clips are preserved. [Website preview](output/renders/dark-skin-website-desktop.png). Likeness remains approximate; see [current progress](output/PROGRESS.md).
 
 Start with [the Arch Linux setup guide](OTIS-ARCH-LINUX-MCP-SETUP.md). Use your existing MCP-capable agent; a second AI extension is unnecessary.
 

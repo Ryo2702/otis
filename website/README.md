@@ -1,6 +1,6 @@
-# OTIS — the interactive character experience
+# GLOM — the interactive character experience
 
-A character-first React / Vite project in JavaScript and JSX. The original OTIS stays on one persistent 3D stage while visitors move between **Meet OTIS**, **His story**, **Annoy OTIS**, and **$OTIS**. No backend, database, authentication, wallet connection, analytics or API keys.
+A character-first React / Vite project in JavaScript and JSX. GLOM stays on one persistent 3D stage while visitors move between **Meet GLOM**, **His story**, **Annoy GLOM**, and **$GLOM**. No backend, database, authentication, wallet connection, analytics or API keys.
 
 ## Run
 
@@ -30,7 +30,11 @@ Source model files (updated with the back repair on 21 October 2026):
 - `../output/OTIS_actions.glb`
 - `../output/OTIS_actions.blend`
 
-`public/models/model-manifest.json` records the original SHA-256 and all ten clips. `npm run assets` regenerates the web copy from the parent project's original export and verifies the decoded result. The saved OTIS render in `public/images/` is only a loading poster. Missing assets, missing rig parts and missing clips show an explicit error and disable character actions; no substitute mascot is generated.
+The latest finish uses darker warm brown skin, a subtle coat sheen and amber rim
+lighting. A single 1024px shadow map supplies animated self-shadows and ground
+shadows; the previous decorative CSS ground shadow has been removed.
+
+`public/models/model-manifest.json` records the original SHA-256 and all ten clips. `npm run assets` regenerates the web copy from the parent project's original export and verifies the decoded result. The saved GLOM render in `public/images/` is only a loading poster. Missing assets, missing rig parts and missing clips show an explicit error and disable character actions; no substitute mascot is generated.
 
 ## Interactions
 
@@ -46,7 +50,7 @@ Source model files (updated with the back repair on 21 October 2026):
 | Left / right controls | `OTIS_LOOK_LEFT` / `OTIS_LOOK_RIGHT` |
 | Idle | `OTIS_IDLE`, with rare randomized glances, blinks or sad reactions |
 
-All six regions have low-polygon invisible raycast volumes fitted to the actual model. Their positions follow skinned and morphed vertices, with orientation following the corresponding bones. Front-facing regions reject rays from behind OTIS. A drag of more than six pixels does not trigger a click. The visible action controls provide keyboard and touch alternatives; additional tail/look controls appear in the Annoy scene.
+All six regions have low-polygon invisible raycast volumes fitted to the actual model. Their positions follow skinned and morphed vertices, with orientation following the corresponding bones. Front-facing regions reject rays from behind GLOM. A drag of more than six pixels does not trigger a click. The visible action controls provide keyboard and touch alternatives; additional tail/look controls appear in the Annoy scene.
 
 Camera dragging uses damped OrbitControls with horizontal rotation, limited vertical angles, no panning and no zoom. Reset returns to the front and clears the active reaction, but keeps session counts. The tail control eases the camera around so the tiny tail can be seen. GSAP only animates the camera reset/rear view; the character itself uses the exported clips.
 
@@ -93,6 +97,6 @@ One cached model, one mixer and one canvas persist across scene changes. Critica
 
 Reduced-motion preferences disable automatic character motion and camera easing. An explicit pause control is available. Manual actions remain usable; labels, focus indicators and live dialogue are provided. Scene buttons support normal keyboard navigation.
 
-The exact full-detail asset still transfers approximately **36.6 MiB** and has roughly **one million triangles**. Lossless compression reduces download size, not GPU mesh cost. Slower phones may need an independently approved lower-detail export; this project preserves OTIS exactly.
+The exact full-detail asset still transfers approximately **36.6 MiB** and has roughly **one million triangles**. Lossless compression reduces download size, not GPU mesh cost. Slower phones may need an independently approved lower-detail export; this project preserves GLOM exactly.
 
 Display font: Fira Sans Condensed ExtraBold, under `public/assets/FONT-LICENSE.txt`. X uses a small brand SVG; interface icons use Lucide React.
