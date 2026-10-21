@@ -1,0 +1,6 @@
+import { UNLOCKS } from '../data/otisDialogue.js';
+export default function AnnoyOtis({ counts }) {
+  const unlocked = UNLOCKS.filter(item => counts.total >= item.at);
+  const next = UNLOCKS.find(item => counts.total < item.at);
+  return <section className="scene-panel annoy-panel" aria-labelledby="annoy-title"><span className="eyebrow">A PERFECTLY NORMAL DAY. RUINED.</span><h2 id="annoy-title">Annoy OTIS.</h2><p>He did not sign up for this.<br/>That hasn’t stopped anyone.</p><div className="reaction-total"><strong>{counts.total.toString().padStart(2, '0')}</strong><span>unnecessary<br/>interactions</span></div><dl className="reaction-counts"><div><dt>Pokes</dt><dd>{counts.pokes}</dd></div><div><dt>Times annoyed</dt><dd>{counts.annoyed}</dd></div><div><dt>Tongue reactions</dt><dd>{counts.tongue}</dd></div></dl><div className="unlocks"><span className="eyebrow">HIS OPINION OF YOU</span><p>{unlocked.at(-1)?.label || 'Unfamiliar nuisance'}</p>{next && <small>{next.at - counts.total} more until his next complaint.</small>}<ul>{unlocked.map(item => <li key={item.at}>✓ {item.label}</li>)}</ul></div><small className="session-note">Just this visit. Just your interactions.</small></section>;
+}

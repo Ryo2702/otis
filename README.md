@@ -2,9 +2,9 @@
 
 ## Interactive website
 
-The React / JavaScript website is in [`website/`](website/README.md). Run `cd website && npm run dev` to preview it. The production build is in `website/dist/`.
+The React / Vite experience is in [`website/`](website/README.md). Run `cd website && npm run dev`. Four scenes share one OTIS model, with six animated raycast regions, camera orbit, all ten clips, story reactions, optional sound and session-only counters.
 
-It uses the saved `output/OTIS_actions.glb` through a losslessly compressed web copy, with all ten animations, mouth/body hotspots, action buttons, and automatic idle return. Set the real contract and Buy / Chart / X destinations in `website/src/config.js` before launch. Build and Three.js playback checks passed; browser review and Sites publication are blocked by this environment’s socket / DNS restrictions.
+The real model loads from `website/public/models/OTIS_actions.glb`; keep its companion `.bin` file beside it. Set verified launch details in `website/src/data/tokenConfig.js`. Model/playback/raycast tests and production compilation pass. Browser QA and publication remain blocked by this environment’s socket / DNS restrictions. The main disk is almost full, so the final build and installed dependencies use temporary storage; see the website README.
 
 
 This project contains the five original reference images, MCP setup, and an editable reconstruction in progress. It does not contain a completed, likeness-approved model.

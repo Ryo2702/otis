@@ -85,7 +85,7 @@ gltf.buffers[0].byteLength = chunks[0].bytes;
 for (let i = 1; i < chunks.length; i++) {
   const name = `OTIS_actions-${i}.bin`;
   gltf.buffers.push({ byteLength: chunks[i].bytes, uri: name });
-  await writeFile(new URL(`../public/assets/${name}`, import.meta.url), Buffer.concat(chunks[i].buffers));
+  await writeFile(new URL(`../public/models/${name}`, import.meta.url), Buffer.concat(chunks[i].buffers));
 }
 const json = Buffer.from(JSON.stringify(gltf));
 const paddedJSON = Buffer.concat([json, Buffer.alloc((4 - json.length % 4) % 4, 0x20)]);
@@ -95,9 +95,9 @@ header.writeUInt32LE(28 + paddedJSON.length + chunks[0].bytes, 8);
 header.writeUInt32LE(paddedJSON.length, 12); header.writeUInt32LE(0x4e4f534a, 16);
 const binHeader = Buffer.alloc(8);
 binHeader.writeUInt32LE(chunks[0].bytes, 0); binHeader.writeUInt32LE(0x004e4942, 4);
-const webGLB = new URL('../public/assets/OTIS_actions.glb', import.meta.url);
+const webGLB = new URL('../public/models/OTIS_actions.glb', import.meta.url);
 await writeFile(webGLB, Buffer.concat([header, paddedJSON, binHeader, ...chunks[0].buffers]));
 assert.deepEqual(snapshot(await io.read(webGLB.pathname)), original, 'Split-buffer model must decode identically');
 report.files = ['OTIS_actions.glb', ...chunks.slice(1).map((_, i) => `OTIS_actions-${i+1}.bin`)];
-await writeFile(new URL('../public/assets/model-manifest.json', import.meta.url), JSON.stringify(report, null, 2) + '\n');
+await writeFile(new URL('../public/models/model-manifest.json', import.meta.url), JSON.stringify(report, null, 2) + '\n');
 console.log('Verified deployable assets:', report.files);

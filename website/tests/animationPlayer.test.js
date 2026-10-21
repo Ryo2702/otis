@@ -57,5 +57,44 @@ test('paused idle stays still but manual actions retain their full strength', ()
 });
 
 test('a missing exported clip fails explicitly instead of silently playing the wrong action', () => {
-  assert.throws(() => createAnimationPlayer(new AnimationMixer(new Object3D()), []), /Missing OTIS clips/);
+  assert.throws(() => createAnimationPlayer(new AnimationMixer(new Object3D()), []), /Missing exported animation clips/);
+});
+
+test('lower priority idle and story requests cannot interrupt manual actions', () => {
+  const { player, advance } = setup();
+  player.play('OTIS_TONGUE_OUT', { priority: 2 });
+  assert.equal(player.play('OTIS_RAGE', { priority: 0 }), false);
+  assert.equal(player.play('OTIS_SAD', { priority: 1 }), false);
+  assert.equal(player.current, 'OTIS_TONGUE_OUT');
+  assert.equal(player.play('OTIS_RAGE', { priority: 2 }), true);
+  advance(1.2); assert.equal(player.current, 'OTIS_IDLE');
+  player.dispose();
+});
+
+test('completion events advance repeated clips and a glance, with clean interruption and reset', () => {
+  const { player, advance, changes } = setup();
+  player.play('OTIS_BLINK', { sequence: ['OTIS_BLINK', 'OTIS_LOOK_LEFT'] });
+  advance(1.05); assert.equal(player.current, 'OTIS_BLINK');
+  advance(1.05); assert.equal(player.current, 'OTIS_LOOK_LEFT');
+  advance(1.1); assert.equal(player.current, 'OTIS_IDLE');
+  assert.deepEqual(changes, ['OTIS_IDLE', 'OTIS_BLINK', 'OTIS_BLINK', 'OTIS_LOOK_LEFT', 'OTIS_IDLE']);
+  player.play('OTIS_BLINK', { sequence: ['OTIS_LOOK_LEFT'] });
+  advance(.4); player.play('OTIS_RAGE'); advance(1.2);
+  assert.equal(player.current, 'OTIS_IDLE');
+  player.play('OTIS_TAIL_WIGGLE', { sequence: ['OTIS_BODY_JIGGLE'] });
+  player.reset(); advance(2);
+  assert.equal(player.current, 'OTIS_IDLE');
+  player.dispose();
+});
+
+test('rare idle reactions vary by random input and are disabled with automatic motion', () => {
+  const root = new Object3D();
+  const clips = CLIP_NAMES.map(name => new AnimationClip(name, 1, []));
+  const player = createAnimationPlayer(new AnimationMixer(root), clips, () => {}, true, () => .1);
+  for (let i = 0; i < 120; i++) player.update(.1);
+  assert.equal(player.current, 'OTIS_BLINK');
+  player.reset(); player.setMotion(false);
+  for (let i = 0; i < 400; i++) player.update(.1);
+  assert.equal(player.current, 'OTIS_IDLE');
+  player.dispose();
 });
