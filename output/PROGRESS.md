@@ -7,7 +7,7 @@ Status: **work in progress; likeness gates have not passed**.
 The animated Blender source and GLB now use deeper warm brown skin with a subtle
 coat highlight. Both eyelids share the same material. The Blender studio has
 less fill light and a warm rim light; the website uses matching warm lighting,
-reduced ambient light, self-shadowing and a shadow-receiving ground plane.
+reduced ambient light, baked self-shadowing and a shadow-receiving ground plane.
 `scripts/darken_skin.py` reproduces the material and studio changes. Neutral
 coordinate hashes remain unchanged, and all ten exported clips pass validation.
 The website model and loading poster were regenerated. All 13 website tests and

@@ -1,6 +1,6 @@
 import { Component, Suspense, useEffect, useRef } from 'react';
 import { Canvas, useThree } from '@react-three/fiber';
-import { OrbitControls } from '@react-three/drei';
+import { BakeShadows, OrbitControls } from '@react-three/drei';
 import { gsap } from 'gsap';
 import OtisModel from './OtisModel.jsx';
 import { frontCamera, CAMERA_TARGET, ORBIT_LIMITS } from '../three/cameraFraming.js';
@@ -61,7 +61,7 @@ export default function OtisCanvas({ ready, error, onError, cameraCommand, reduc
         <planeGeometry args={[16, 16]}/><shadowMaterial transparent opacity={.24} depthWrite={false}/>
       </mesh>
       <CameraRig command={cameraCommand} reduced={reduced} noteActivity={noteActivity} onError={onError}/>
-      <Suspense fallback={null}><OtisModel {...modelProps}/></Suspense>
+      <Suspense fallback={null}><OtisModel {...modelProps}/><BakeShadows/></Suspense>
     </Canvas></ModelBoundary>}
     {error && <div className="development-warning" role="alert"><strong>GLOM could not load.</strong><p>{error}</p><code>/models/OTIS_actions.glb</code><p>Check that the GLB and its companion buffer are deployed together, with all ten exported clips.</p><button onClick={() => window.location.reload()}>Retry GLOM</button></div>}
   </div>;

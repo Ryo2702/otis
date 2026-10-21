@@ -58,7 +58,7 @@ export function createAnimationPlayer(mixer, clips, onChange = () => {}, motion 
     setMotion(enabled) { automaticMotion = enabled; actions.get('OTIS_IDLE').paused = !enabled; noteActivity(); },
     reset() { sequence = []; priority = 0; noteActivity(); start('OTIS_IDLE'); },
     update(delta) {
-      const step = Math.min(delta, .1);
+      const step = Math.min(delta, .5);
       mixer.update(step);
       for (const [action, deadline] of retiring) if (mixer.time >= deadline) { action.stop(); retiring.delete(action); }
       if (automaticMotion && current === 'OTIS_IDLE') {

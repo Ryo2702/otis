@@ -31,8 +31,9 @@ Source model files (updated with the back repair on 21 October 2026):
 - `../output/OTIS_actions.blend`
 
 The latest finish uses darker warm brown skin, a subtle coat sheen and amber rim
-lighting. A single 1024px shadow map supplies animated self-shadows and ground
-shadows; the previous decorative CSS ground shadow has been removed.
+lighting. A single baked 1024px shadow map supplies self-shadows and ground
+shadows without slowing the million-triangle character animations; the previous
+decorative CSS ground shadow has been removed.
 
 `public/models/model-manifest.json` records the original SHA-256 and all ten clips. `npm run assets` regenerates the web copy from the parent project's original export and verifies the decoded result. The saved GLOM render in `public/images/` is only a loading poster. Missing assets, missing rig parts and missing clips show an explicit error and disable character actions; no substitute mascot is generated.
 
